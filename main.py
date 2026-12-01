@@ -11,14 +11,19 @@ import sys
 
 # DRAFT v1 (written first, then revised in-session):
 #   "I used my last 1% deleting your search history. You're welcome. Tell no one I was ever here."
-# REVISION v2 (final): cut the filler, keep the punch.
+# REVISION v2: cut the filler, keep the punch.
 #   - "I used" -> "Spent" (tighter, phone-voice, no throat-clearing)
 #   - "Tell no one I was ever here." -> "I was never here." (the phone
 #     erasing itself is the joke; saying it shorter lands it harder)
+# REVISION v3 (fix-up): add the self-erasing twist.
+#   - "You're welcome." -> ", including this message." (the phone deletes
+#     its own last words too — the message you're reading is already
+#     gone, which makes "I was never here." land as a second punchline
+#     instead of a repeat)
 #   Angle: not begging the charger, not promising to behave — the phone
 #   spends its final percent as a loyal accomplice, deleting the owner's
 #   search history, then denies it ever existed.
-LINE = "Spent my last 1% deleting your search history. You're welcome. I was never here."
+LINE = "Spent my last 1% deleting your search history, including this message. I was never here."
 
 
 def main() -> int:
